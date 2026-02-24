@@ -1,0 +1,16 @@
+/* базовые стили */
+@import 'Basic/reset.css';
+@import 'Basic/fonts.css';
+@import 'Basic/vars.css';
+@import 'Basic/global.css';
+
+/* Components */
+@import 'Components/footer.css';
+@import 'Components/header.css';
+@import 'Components/btn.css';
+
+/* home */                                                                          
+@import 'home/home.css';
+@import 'home/cards.css';
+@import 'home/case-study.css';
+@import 'home/awards.css';

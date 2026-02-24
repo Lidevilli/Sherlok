@@ -1,0 +1,17 @@
+.card--buttons {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 160%;
+    color: var(--light);
+    margin-top: 16px;
+    
+    
+}
+
+.card--button {
+    border-color: var(--light);
+    border: 1px solid;
+    border-radius: 19px;
+    padding: 5px 11px;
+    
+}

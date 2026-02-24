@@ -1,0 +1,41 @@
+.cards__inner {
+    max-width: 1400px;
+    gap: 24px;
+    color: var(--light);
+    padding: 20px 0px;
+    display: flex;
+    
+}
+
+.card1 {
+    display: flex;
+    flex-direction: column;
+    max-width: 688px;
+    padding: 36px;
+    border-radius: 20px;
+    background: linear-gradient(95deg, #8338ec 0%, #9c2ef5 100%);
+}
+
+.card2 {
+    display: flex;
+    flex-direction: column;
+    max-width: 688px;
+    padding: 36px;
+    border-radius: 20px;
+    background: linear-gradient(95deg, #9e2df6 0%, #b923ff 100%);
+}
+
+.card--title {
+    font-weight: 400;
+    font-size: 32px;
+    letter-spacing: -0.01em;
+    margin-bottom: 97px;
+}
+
+.card--text {
+    margin-top: auto;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 160%;
+}
+

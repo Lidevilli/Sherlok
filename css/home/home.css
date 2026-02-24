@@ -1,0 +1,51 @@
+.home {
+    background-color: var(--royal);
+    border-radius: 0 0 20px 20px;
+    padding: 110px 36px 40px;
+    max-width: 1400px;
+    min-height: 598px;
+}
+
+.home__footer {
+    margin-top: 60px;
+    padding: 60px 0 0;
+    align-items: end;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.home--title {
+    max-width: 900px;
+    font-weight: 500;
+    font-size: 100px;
+    line-height: 100%;
+    letter-spacing: -0.05em;
+    color: var(--lavander);
+}
+
+.home--span {
+    font-family: var(--geor);
+    font-style: italic;
+    font-weight: 400;
+    background: linear-gradient(90deg, #8338ec 0%, #b923ff 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.home--text {
+    margin-top: 24px;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 120%;
+    letter-spacing: -0.04em;
+    color: var(--lavander);
+}
+
+.home__footer--span {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 160%;
+    color: var(--lavander);
+}

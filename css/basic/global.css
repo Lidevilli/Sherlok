@@ -1,0 +1,32 @@
+body {
+    background-color: var(--deep);
+    font-family: var(--mont);
+    font-weight: 400;
+}
+
+.container {
+    padding: 20px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.arrow {
+    align-items: center;
+    margin: 0 0 0 10px;
+}
+
+.three {
+    background-color: var(--lavander);
+}
+
+.four {
+    background-color: var(--royal);
+}
+
+.five {
+    background-color: var(--lavander);
+}
+
+.six {
+    background-color: var(--royal);
+}
