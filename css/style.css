@@ -1,13 +1,13 @@
 /* базовые стили */
-@import 'Basic/reset.css';
-@import 'Basic/fonts.css';
-@import 'Basic/vars.css';
-@import 'Basic/global.css';
+@import 'basic/reset.css';
+@import 'basic/fonts.css';
+@import 'basic/vars.css';
+@import 'basic/global.css';
 
-/* Components */
-@import 'Components/footer.css';
-@import 'Components/header.css';
-@import 'Components/btn.css';
+/* components */
+@import 'components/footer.css';
+@import 'components/header.css';
+@import 'components/btn.css';
 
 /* home */                                                                          
 @import 'home/home.css';

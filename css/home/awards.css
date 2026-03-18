@@ -43,3 +43,9 @@
     line-height: 160%;
     text-transform: uppercase;
 }
+ 
+.awards--arrow {
+    position: relative;
+    align-items: center;
+    
+}
